@@ -66,3 +66,12 @@ More features and modules will be added as the project progresses.
 
 
 **Building smarter solutions for farmers through data and Artificial Intelligence.
+
+
+
+
+
+
+
+
+
