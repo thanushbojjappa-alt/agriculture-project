@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriLive | Smart Agriculture Market</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🌾 AgriLive</div>
+    <nav>
+        <a href="/" class="active">Home</a>
+        <a href="#prices">Market Prices</a>
+        <a href="/login" class="login-btn">Login</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">SMART AGRICULTURE PLATFORM</span>
+            <h1>Know Your Market.<br><span>Grow Your Profit.</span></h1>
+            <p>
+                Monitor daily agricultural market prices across Andhra Pradesh.
+                Make smarter selling decisions with AgriLive.
+            </p>
+            <a href="#prices" class="primary-btn">Explore Market Prices →</a>
+        </div>
+
+        <div class="hero-visual">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="crop-model">🌾</div>
+            <div class="floating-card">
+                <span>Market Updates</span>
+                <h3>Daily Rates</h3>
+                <small>Andhra Pradesh</small>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <span>🌱</span>
+            <p>Commodities</p>
+            <h2 id="commodityCount">6+</h2>
+        </div>
+        <div class="stat-card">
+            <span>🏪</span>
+            <p>Markets</p>
+            <h2>4</h2>
+        </div>
+        <div class="stat-card">
+            <span>📊</span>
+            <p>Price Monitoring</p>
+            <h2>Daily</h2>
+        </div>
+    </section>
+
+    <section class="market-section" id="prices">
+        <div class="section-heading">
+            <span class="tag">MARKET INTELLIGENCE</span>
+            <h2>Live Mandi Market Prices</h2>
+            <p>Check the latest available crop and vegetable prices.</p>
+        </div>
+
+        <div class="controls">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search crop (Tomato, Groundnut...)"
+            >
+
+            <select id="marketFilter">
+                <option value="all">All Markets</option>
+                <option value="Anantapur">Anantapur</option>
+                <option value="Hindupur">Hindupur</option>
+                <option value="Kurnool">Kurnool</option>
+                <option value="Guntur">Guntur</option>
+            </select>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Commodity</th>
+                        <th>Market / Mandi</th>
+                        <th>Min Price</th>
+                        <th>Max Price</th>
+                        <th>Modal Price</th>
+                    </tr>
+                </thead>
+                <tbody id="priceTableBody"></tbody>
+            </table>
+        </div>
+
+        <p class="note">
+            * Prices are sample demonstration data, not verified live mandi rates.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <h3>🌾 AgriLive Market</h3>
+    <p>Smart Technology for Smart Farmers.</p>
+    <p>© 2026 AgriLive. All Rights Reserved.</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

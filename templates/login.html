@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgriLive - Login</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="login-page">
+
+    <div class="login-card">
+
+        <div class="login-icon">🌾</div>
+
+        <h1>Welcome to AgriLive</h1>
+
+        <p>Smart Agricultural Market Platform</p>
+
+        <form id="loginForm">
+
+            <label for="username">Username / Email</label>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter your username"
+                required
+            >
+
+            <label for="password">Password</label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <label for="role">Login As</label>
+
+            <select id="role" required>
+
+                <option value="Farmer">Farmer</option>
+
+                <option value="Admin">Admin</option>
+
+            </select>
+
+            <button type="submit" class="primary-btn login-submit">
+                Login →
+            </button>
+
+        </form>
+
+        <p id="loginMessage"></p>
+
+        <div class="login-footer">
+
+            <a href="/">← Back to Home</a>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
